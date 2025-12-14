@@ -10,7 +10,7 @@ import com.mongodb.client.MongoDatabase;
 public class MongoDBUtil {
     
     // MongoDB connection string - update this with your MongoDB instance
-    private static final String CONNECTION_STRING = "mongodb://testdb:admin123@ac-c01whuk-shard-00-00.lggnljw.mongodb.net:27017,ac-c01whuk-shard-00-01.lggnljw.mongodb.net:27017,ac-c01whuk-shard-00-02.lggnljw.mongodb.net:27017/?replicaSet=atlas-5buyq0-shard-0&ssl=true&authSource=admin";
+    private static final String CONNECTION_STRING = "";
     
     // Database name
     private static final String DATABASE_NAME = "course_management_db";
