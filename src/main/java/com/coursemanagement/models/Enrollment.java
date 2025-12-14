@@ -6,12 +6,6 @@ import java.util.Date;
 
 /**
  * Enrollment Model Class
- * 
- * Represents a student's enrollment in a course.
- * Links students to courses with enrollment date tracking.
- * 
- * @author Course Management System Team
- * @version 1.0
  */
 public class Enrollment {
     
@@ -32,12 +26,6 @@ public class Enrollment {
     
     /**
      * Constructor with all fields
-     * 
-     * @param studentId ID of the student
-     * @param studentName Name of the student
-     * @param courseId ID of the course
-     * @param courseName Name of the course
-     * @param courseCode Code of the course
      */
     public Enrollment(ObjectId studentId, String studentName, ObjectId courseId, 
                      String courseName, String courseCode) {
@@ -51,8 +39,6 @@ public class Enrollment {
     
     /**
      * Converts this Enrollment object to a MongoDB Document
-     * 
-     * @return Document representation of the enrollment
      */
     public Document toDocument() {
         Document doc = new Document();
@@ -70,9 +56,6 @@ public class Enrollment {
     
     /**
      * Creates an Enrollment object from a MongoDB Document
-     * 
-     * @param doc MongoDB document
-     * @return Enrollment object
      */
     public static Enrollment fromDocument(Document doc) {
         if (doc == null) return null;

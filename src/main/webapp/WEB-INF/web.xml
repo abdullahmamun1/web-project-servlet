@@ -22,7 +22,6 @@
     </session-config>
 
     <!-- LoginServlet Configuration -->
-    <!-- Reference: https://javapapers.com/servlet/what-is-servlet-mapping/ -->
     <servlet>
         <servlet-name>LoginServlet</servlet-name>
         <servlet-class>com.coursemanagement.servlets.LoginServlet</servlet-class>

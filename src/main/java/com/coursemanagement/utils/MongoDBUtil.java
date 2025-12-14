@@ -6,14 +6,6 @@ import com.mongodb.client.MongoDatabase;
 
 /**
  * MongoDB Connection Utility Class
- * 
- * This class provides a singleton instance for MongoDB database connection.
- * It manages the connection lifecycle and provides access to the database.
- * 
- * Reference: https://www.journaldev.com/4011/mongodb-java-servlet-web-application-example-tutorial
- * 
- * @author Course Management System Team
- * @version 1.0
  */
 public class MongoDBUtil {
     
@@ -35,9 +27,6 @@ public class MongoDBUtil {
     
     /**
      * Gets the MongoDB client instance (singleton pattern)
-     * Creates a new connection if it doesn't exist
-     * 
-     * @return MongoClient instance
      */
     public static synchronized MongoClient getMongoClient() {
         if (mongoClient == null) {
@@ -54,8 +43,6 @@ public class MongoDBUtil {
     
     /**
      * Gets the database instance
-     * 
-     * @return MongoDatabase instance
      */
     public static synchronized MongoDatabase getDatabase() {
         if (database == null) {
@@ -70,7 +57,6 @@ public class MongoDBUtil {
     
     /**
      * Closes the MongoDB connection
-     * Should be called when the application shuts down
      */
     public static synchronized void close() {
         if (mongoClient != null) {

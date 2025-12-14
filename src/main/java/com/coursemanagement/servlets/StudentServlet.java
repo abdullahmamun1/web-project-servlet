@@ -20,24 +20,11 @@ import java.util.List;
 
 /**
  * StudentServlet - Handles student operations
- * 
- * This servlet allows students to:
- * - View available courses
- * - Register for new courses
- * - View their enrolled courses
- * 
- * @author Course Management System Team
- * @version 1.0
  */
 public class StudentServlet extends HttpServlet {
     
     /**
      * Handles GET requests - displays student dashboard
-     * 
-     * @param request HttpServletRequest object
-     * @param response HttpServletResponse object
-     * @throws ServletException if servlet error occurs
-     * @throws IOException if I/O error occurs
      */
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) 
@@ -97,11 +84,6 @@ public class StudentServlet extends HttpServlet {
     
     /**
      * Handles POST requests - enrolls student in a course
-     * 
-     * @param request HttpServletRequest object
-     * @param response HttpServletResponse object
-     * @throws ServletException if servlet error occurs
-     * @throws IOException if I/O error occurs
      */
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response) 

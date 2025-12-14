@@ -9,21 +9,11 @@ import java.io.IOException;
 
 /**
  * LogoutServlet - Handles user logout
- * 
- * This servlet terminates user sessions and redirects to the login page.
- * 
- * @author Course Management System Team
- * @version 1.0
  */
 public class LogoutServlet extends HttpServlet {
     
     /**
      * Handles GET requests - processes logout
-     * 
-     * @param request HttpServletRequest object
-     * @param response HttpServletResponse object
-     * @throws ServletException if servlet error occurs
-     * @throws IOException if I/O error occurs
      */
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) 

@@ -5,12 +5,6 @@ import org.bson.types.ObjectId;
 
 /**
  * User Model Class
- * 
- * Represents a user in the course management system.
- * Supports three user types: STUDENT, TEACHER, and ADMIN.
- * 
- * @author Course Management System Team
- * @version 1.0
  */
 public class User {
     
@@ -35,11 +29,6 @@ public class User {
     
     /**
      * Constructor with all fields
-     * 
-     * @param username User's username
-     * @param password User's password
-     * @param userType User's role (STUDENT, TEACHER, or ADMIN)
-     * @param fullName User's full name
      */
     public User(String username, String password, UserType userType, String fullName) {
         this.username = username;
@@ -50,8 +39,6 @@ public class User {
     
     /**
      * Converts this User object to a MongoDB Document
-     * 
-     * @return Document representation of the user
      */
     public Document toDocument() {
         Document doc = new Document();
@@ -67,9 +54,6 @@ public class User {
     
     /**
      * Creates a User object from a MongoDB Document
-     * 
-     * @param doc MongoDB document
-     * @return User object
      */
     public static User fromDocument(Document doc) {
         if (doc == null) return null;

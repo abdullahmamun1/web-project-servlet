@@ -5,12 +5,6 @@ import org.bson.types.ObjectId;
 
 /**
  * Course Model Class
- * 
- * Represents a course in the course management system.
- * Each course has a name, code, description, and assigned teacher.
- * 
- * @author Course Management System Team
- * @version 1.0
  */
 public class Course {
     
@@ -29,12 +23,6 @@ public class Course {
     
     /**
      * Constructor with all fields
-     * 
-     * @param courseName Name of the course
-     * @param courseCode Unique course code
-     * @param description Course description
-     * @param teacherId ID of the assigned teacher
-     * @param teacherName Name of the assigned teacher
      */
     public Course(String courseName, String courseCode, String description, 
                   ObjectId teacherId, String teacherName) {
@@ -47,8 +35,6 @@ public class Course {
     
     /**
      * Converts this Course object to a MongoDB Document
-     * 
-     * @return Document representation of the course
      */
     public Document toDocument() {
         Document doc = new Document();
@@ -65,9 +51,6 @@ public class Course {
     
     /**
      * Creates a Course object from a MongoDB Document
-     * 
-     * @param doc MongoDB document
-     * @return Course object
      */
     public static Course fromDocument(Document doc) {
         if (doc == null) return null;

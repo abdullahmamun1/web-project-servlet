@@ -20,23 +20,11 @@ import java.util.List;
 
 /**
  * TeacherServlet - Handles teacher operations
- * 
- * This servlet allows teachers to:
- * - View courses assigned to them
- * - Select a course to view enrolled students
- * 
- * @author Course Management System Team
- * @version 1.0
  */
 public class TeacherServlet extends HttpServlet {
     
     /**
      * Handles GET requests - displays teacher dashboard
-     * 
-     * @param request HttpServletRequest object
-     * @param response HttpServletResponse object
-     * @throws ServletException if servlet error occurs
-     * @throws IOException if I/O error occurs
      */
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) 

@@ -13,27 +13,10 @@ import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 import java.io.IOException;
 
-/**
- * LoginServlet - Handles user authentication
- * 
- * This servlet processes login requests and manages user sessions.
- * It validates user credentials against the MongoDB database and
- * redirects users to appropriate dashboards based on their role.
- * 
- * Reference: http://javabyprakash.blogspot.com/2015/01/simple-login-demo-using-jsp-servlet-and.html
- * 
- * @author Course Management System Team
- * @version 1.0
- */
 public class LoginServlet extends HttpServlet {
     
     /**
      * Handles GET requests - displays the login page
-     * 
-     * @param request HttpServletRequest object
-     * @param response HttpServletResponse object
-     * @throws ServletException if servlet error occurs
-     * @throws IOException if I/O error occurs
      */
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) 
@@ -43,11 +26,6 @@ public class LoginServlet extends HttpServlet {
     
     /**
      * Handles POST requests - processes login authentication
-     * 
-     * @param request HttpServletRequest object containing username and password
-     * @param response HttpServletResponse object
-     * @throws ServletException if servlet error occurs
-     * @throws IOException if I/O error occurs
      */
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response) 
